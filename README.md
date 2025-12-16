@@ -3,7 +3,7 @@
 
 ## ✨ Funcionalidades
 - Estrutura inicial com React + Vite.
-- Preparado para integração com API REST.
+- Integração com API REST.
 - Suporte a variáveis de ambiente via Vite.
 
 ---
